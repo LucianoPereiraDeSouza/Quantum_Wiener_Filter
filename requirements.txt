@@ -1,0 +1,6 @@
+qiskit>=2.3
+qiskit-aer>=0.17
+numpy>=1.26
+scipy>=1.14
+pandas>=2.2
+matplotlib>=3.9
